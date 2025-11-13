@@ -1,0 +1,3 @@
+C:/codeCPP/lab1/build/CMakeFiles/laboratory1.dir
+C:/codeCPP/lab1/build/CMakeFiles/edit_cache.dir
+C:/codeCPP/lab1/build/CMakeFiles/rebuild_cache.dir

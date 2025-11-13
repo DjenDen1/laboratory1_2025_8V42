@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/codeCPP/lab1/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\laboratory1.dir\\main.cpp.obj -c C:\\codeCPP\\lab1\\main.cpp",
+  "file": "C:/codeCPP/lab1/main.cpp",
+  "output": "C:/codeCPP/lab1/build/CMakeFiles/laboratory1.dir/main.cpp.obj"
+}
+]
